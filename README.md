@@ -15,3 +15,4 @@ A neighborhood bakery serving fresh bread and pastries daily.
 
 ## Ordering
 Orders for 10 or more items need 48 hours notice.
+See[menu.md](menu.md) for what we bake
