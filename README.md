@@ -3,11 +3,14 @@ A neighborhood bakery serving fresh bread and pastries daily.
 
 ## Hours
 -Monday to Friday: 7am to 6pm
+
 -Saturday: 8am to 4pm
+
 -Sunday: closed
 
 ## Contact
 -Phone: 555-0142
+
 -Email: orders@brightpathbakery.example
 
 ## Ordering
